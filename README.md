@@ -4,7 +4,7 @@ AI Strategy & Governance | MSIS @ Georgia State University | Policy × Technolog
 
 I sit at the intersection of artificial intelligence, business strategy, and human-centered design. 
 My background is in policy research and consulting (PwC Ghana, Parliament of Ghana), 
-and I'm now building at the frontier of responsible AI and digital innovation.
+and I'm now building at the frontier of responsible AI and digital innovation. 
 
 ---
 
